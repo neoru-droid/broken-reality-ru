@@ -54,5 +54,7 @@
 
 Исходный словарь перевода опубликован в [`translations/ru_dict.json`](translations/ru_dict.json) под лицензией MIT. Нашли опечатку или неточность - создайте [Issue](https://github.com/neoru-droid/broken-reality-ru/issues/new/choose).
 
-Перевод сделан нейросетью и проверен в игре.
-Обсуждение перевода в Steam: https://steamcommunity.com/app/757480/discussions/0/569304523156291627/
+Перевод сделан с помощью нейросети и проверен в игре.
+
+- [Страница перевода](https://neoru-droid.github.io/games/broken-reality/)
+- [Обсуждение перевода в Steam](https://steamcommunity.com/app/757480/discussions/0/569304523156291627/)
