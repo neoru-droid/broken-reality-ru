@@ -1,10 +1,12 @@
-# Broken Reality - Русификатор
+# Русификатор Broken Reality (v1.1)
 
-Полный перевод текста на русский язык: 1 679 строк (все 7 баз диалогов, 30 заданий, системные терминалы, обучение, HUD, имена персонажей и меню) с системными кириллическими шрифтами `Tahoma` и `Consolas`, без изменения исходных файлов игры.
+Полный перевод текста на русский язык: 1 679 строк (все 7 баз диалогов, 30 заданий, системные терминалы, обучение, HUD, имена персонажей и меню) с системными кириллическими шрифтами `Tahoma` и `Consolas`, без изменения исходных файлов игры (Windows и Steam Deck, без `.exe`).
 
 ## Скачать
 
-**[Скачать русификатор v1.0 на GitHub Releases](https://github.com/neoru-droid/broken-reality-ru/releases/latest)** · [Как установить](#установка)
+**[Скачать русификатор v1.1 (BrokenReality-RU-v1.1.zip)](https://github.com/neoru-droid/broken-reality-ru/releases/latest)** · [Как установить](#установка-windows-0-exe)
+
+- **VirusTotal (`BrokenReality-RU-v1.1.zip`):** [0/67](https://www.virustotal.com/gui/file/3a53e97189123965119abbd8b48c0f3fc0a4d98da40a39f94281ac3d5895856f) (`SHA-256: 3a53e97189123965119abbd8b48c0f3fc0a4d98da40a39f94281ac3d5895856f`)
 
 Проверено на версии Steam / ПК (Unity 2018.2.1f1 Mono x64).
 
@@ -30,23 +32,20 @@
 - Кириллические системные шрифты Windows/Proton (`Tahoma` для диалогов в стиле Windows 95 и подсказок, `Consolas Bold` для терминалов и заголовков локаций; иконки `FontAwesome` сохранены).
 - Исходные файлы игры не изменяются - перевод работает через лёгкий загрузчик `winhttp.dll` и удаляется в один клик.
 
-## Установка
+## Установка (Windows, 0 .exe)
 
-### Windows
+1. Скачайте архив `BrokenReality-RU-v1.1.zip` в разделе [Releases](https://github.com/neoru-droid/broken-reality-ru/releases/latest) и распакуйте его целиком в любую временную папку.
+2. Запустите `BrokenReality-RU-Install.bat`, проверьте папку с игрой в окне установщика и нажмите **«Установить русификатор»**.
+3. Для удаления перевода запустите `BrokenReality-RU-Install.bat` снова и нажмите **«Вернуть оригинал»** (или вручную удалите файлы из `payload/files/`).
 
-1. Скачайте архив `BrokenReality-RU-v1.0.zip` в разделе [Releases](https://github.com/neoru-droid/broken-reality-ru/releases/latest) и распакуйте его целиком в любую папку.
-2. Запустите `BrokenReality-RU-Setup.exe`, выберите папку с игрой и нажмите **«Установить»**.
-3. Если установщик не запускается, используйте `install-manual.bat` из архива.
-4. Для удаления перевода снова запустите `BrokenReality-RU-Setup.exe` и нажмите **«Удалить»**.
-
-### Steam Deck / Linux (Proton)
+## Установка (Steam Deck / Linux)
 
 1. Распакуйте архив и запустите в терминале:
    ```bash
-   ./install-steamdeck.sh
+   chmod +x install-steamdeck.sh && ./install-steamdeck.sh
    ```
 2. В параметрах запуска игры в Steam пропишите:
-   ```
+   ```text
    WINEDLLOVERRIDES="winhttp=n,b" %command%
    ```
 
@@ -56,5 +55,4 @@
 
 Перевод сделан с помощью нейросети и проверен в игре.
 
-- [Страница перевода](https://neoru-droid.github.io/games/broken-reality/)
 - [Обсуждение перевода в Steam](https://steamcommunity.com/app/757480/discussions/0/569304523156291627/)
