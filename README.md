@@ -4,7 +4,7 @@
 
 ## Скачать
 
-**[Скачать русификатор v1.2 (BrokenReality-RU-v1.2.zip)](https://github.com/neoru-droid/broken-reality-ru/releases/latest)** · **VirusTotal:** [0/67](https://www.virustotal.com/gui/file/95eafa6ffeda8510f33397e8b0bec75ff1840cd7067801a564f404f8c63d3dd8) · [Как установить](#установка-windows) · [Страница на neoru-droid.com](https://neoru-droid.com/games/broken-reality/)
+**[Скачать русификатор v1.2 (BrokenReality-RU-v1.2.zip)](https://github.com/neoru-droid/broken-reality-ru/releases/latest)** · **VirusTotal:** [0/67](https://www.virustotal.com/gui/file/95eafa6ffeda8510f33397e8b0bec75ff1840cd7067801a564f404f8c63d3dd8) · [Как установить](#установка-windows)
 
 - **Что нового в v1.2 (Steam `v1.0`):** переведены все ранги профиля (включая стартовый «Новичок» и «Сильный»), динамические заголовки локаций и системные уведомления HUD; убраны переносы 1-2 букв на кнопках главного меню и интерфейса (в том числе «ВЫЙТИ»).
 - **SHA-256 (`BrokenReality-RU-v1.2.zip`, 397 077 Б):** `95eafa6ffeda8510f33397e8b0bec75ff1840cd7067801a564f404f8c63d3dd8`
@@ -56,5 +56,4 @@
 
 Перевод сделан с помощью нейросети и проверен в игре.
 
-- [Страница игры на neoru-droid.com](https://neoru-droid.com/games/broken-reality/)
 - [Обсуждение перевода в Steam](https://steamcommunity.com/app/757480/discussions/0/569304523156291627/)
