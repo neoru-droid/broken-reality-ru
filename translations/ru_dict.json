@@ -9033,7 +9033,7 @@
     "id": "ui_0057",
     "kind": "ui",
     "en": "E X I T",
-    "ru": "В Ы Х О Д"
+    "ru": "ВЫХОД"
   },
   {
     "id": "ui_0058",
@@ -9201,7 +9201,7 @@
     "id": "ui_0085",
     "kind": "ui",
     "en": "LOCAL KEY ITEMS\t",
-    "ru": "ПРЕДМЕТЫ ЛОКАЦИИ\t"
+    "ru": "ПРЕДМЕТЫ ЛОКАЦИИ"
   },
   {
     "id": "ui_0086",
@@ -9411,7 +9411,7 @@
     "id": "ui_0123",
     "kind": "ui",
     "en": "Q U I T",
-    "ru": "В Ы Й Т И"
+    "ru": "ВЫЙТИ"
   },
   {
     "id": "ui_0124",
@@ -10078,5 +10078,251 @@
     "kind": "ui",
     "en": "LOCATION",
     "ru": "КАРТА"
+  },
+  {
+    "id": "cs_0051",
+    "kind": "cs",
+    "en": "Rising",
+    "ru": "Растущий"
+  },
+  {
+    "id": "cs_0052",
+    "kind": "cs",
+    "en": "Trendy",
+    "ru": "Трендовый"
+  },
+  {
+    "id": "cs_0053",
+    "kind": "cs",
+    "en": "Strong",
+    "ru": "Сильный"
+  },
+  {
+    "id": "cs_0054",
+    "kind": "cs",
+    "en": "STRONG",
+    "ru": "СИЛЬНЫЙ"
+  },
+  {
+    "id": "cs_0055",
+    "kind": "cs",
+    "en": "HOT",
+    "ru": "ГОРЯЧИЙ"
+  },
+  {
+    "id": "cs_0056",
+    "kind": "cs",
+    "en": "Hot",
+    "ru": "Горячий"
+  },
+  {
+    "id": "cs_0057",
+    "kind": "cs",
+    "en": "Influencer",
+    "ru": "Инфлюенсер"
+  },
+  {
+    "id": "cs_0058",
+    "kind": "cs",
+    "en": "Viral",
+    "ru": "Вирусный"
+  },
+  {
+    "id": "cs_0059",
+    "kind": "cs",
+    "en": "Celeb",
+    "ru": "Звезда"
+  },
+  {
+    "id": "cs_0060",
+    "kind": "cs",
+    "en": "Illuminated",
+    "ru": "Просветлённый"
+  },
+  {
+    "id": "cs_0061",
+    "kind": "ui",
+    "en": "TITLE",
+    "ru": "РАНГ"
+  },
+  {
+    "id": "cs_0062",
+    "kind": "cs",
+    "en": "@quaNet",
+    "ru": "@кваНет"
+  },
+  {
+    "id": "cs_0063",
+    "kind": "cs",
+    "en": "A Q U A N E T",
+    "ru": "А К В А Н Е Т"
+  },
+  {
+    "id": "cs_0064",
+    "kind": "cs",
+    "en": "Accelerator",
+    "ru": "Ускоритель"
+  },
+  {
+    "id": "cs_0065",
+    "kind": "cs",
+    "en": "CR4DL3",
+    "ru": "К0ЛЫБ3ЛЬ"
+  },
+  {
+    "id": "cs_0066",
+    "kind": "cs",
+    "en": "Chill Pool",
+    "ru": "Чилл-бассейн"
+  },
+  {
+    "id": "cs_0067",
+    "kind": "cs",
+    "en": "Cool Party",
+    "ru": "Крутая тусовка"
+  },
+  {
+    "id": "cs_0068",
+    "kind": "cs",
+    "en": "D447H",
+    "ru": "СМ3Р7Ь"
+  },
+  {
+    "id": "cs_0069",
+    "kind": "cs",
+    "en": "Dissipation",
+    "ru": "Рассеивание"
+  },
+  {
+    "id": "cs_0070",
+    "kind": "cs",
+    "en": "Dragon Road",
+    "ru": "Дорога Дракона"
+  },
+  {
+    "id": "cs_0071",
+    "kind": "cs",
+    "en": "Federal District",
+    "ru": "Федеральный округ"
+  },
+  {
+    "id": "cs_0072",
+    "kind": "cs",
+    "en": "Geocity",
+    "ru": "ГеоСити"
+  },
+  {
+    "id": "cs_0073",
+    "kind": "cs",
+    "en": "Memory",
+    "ru": "Память"
+  },
+  {
+    "id": "cs_0074",
+    "kind": "cs",
+    "en": "Mother",
+    "ru": "Мать"
+  },
+  {
+    "id": "cs_0075",
+    "kind": "cs",
+    "en": "Motor",
+    "ru": "Двигатель"
+  },
+  {
+    "id": "cs_0076",
+    "kind": "cs",
+    "en": "Nice Hostel",
+    "ru": "Хостел «Найс»"
+  },
+  {
+    "id": "cs_0077",
+    "kind": "cs",
+    "en": "PL1N7H",
+    "ru": "П0С74М3Н7"
+  },
+  {
+    "id": "cs_0078",
+    "kind": "cs",
+    "en": "Plaza Paradisso",
+    "ru": "Плаза Парадиссо"
+  },
+  {
+    "id": "cs_0079",
+    "kind": "cs",
+    "en": "Processing",
+    "ru": "Обработка"
+  },
+  {
+    "id": "cs_0080",
+    "kind": "cs",
+    "en": "Quad",
+    "ru": "Квад"
+  },
+  {
+    "id": "cs_0081",
+    "kind": "cs",
+    "en": "Ristorante Chido",
+    "ru": "Ресторан «Чидо»"
+  },
+  {
+    "id": "cs_0082",
+    "kind": "cs",
+    "en": "VIP Party",
+    "ru": "VIP-вечеринка"
+  },
+  {
+    "id": "cs_0083",
+    "kind": "cs",
+    "en": "CAR DOWNLOADED",
+    "ru": "ТАЧКА СКАЧАНА"
+  },
+  {
+    "id": "cs_0084",
+    "kind": "cs",
+    "en": "INCIDENT PHOTO",
+    "ru": "ФОТО ПРОИСШЕСТВИЯ"
+  },
+  {
+    "id": "cs_0085",
+    "kind": "cs",
+    "en": "SWIM LEARNED",
+    "ru": "НАВЫК SWIM ИЗУЧЕН"
+  },
+  {
+    "id": "cs_0086",
+    "kind": "cs",
+    "en": "GOT TRIANGLE LENS",
+    "ru": "ПОЛУЧЕНА ЛИНЗА ТРЕУГОЛЬНИКОВ"
+  },
+  {
+    "id": "cs_0087",
+    "kind": "cs",
+    "en": "TRIANGLE FOUND",
+    "ru": "ТРЕУГОЛЬНИК НАЙДЕН"
+  },
+  {
+    "id": "cs_0088",
+    "kind": "cs",
+    "en": "Click to interact",
+    "ru": "Нажмите для взаимодействия"
+  },
+  {
+    "id": "cs_0089",
+    "kind": "cs",
+    "en": "RESPECT+",
+    "ru": "УВАЖЕНИЕ+"
+  },
+  {
+    "id": "cs_0090",
+    "kind": "cs",
+    "en": "HOLST",
+    "ru": "УБРАТЬ"
+  },
+  {
+    "id": "cs_0091",
+    "kind": "cs",
+    "en": "Holst",
+    "ru": "Убрать"
   }
 ]
